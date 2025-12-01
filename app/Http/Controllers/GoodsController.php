@@ -13,7 +13,7 @@ class GoodsController extends Controller
     public function index()
     {
         return view('home', [
-            'goods' => Goods::latest()->paginate(10)
+            'goods' => Goods::latest()->paginate(10),
         ]);
     }
 
@@ -47,7 +47,7 @@ class GoodsController extends Controller
     public function edit(Goods $goods)
     {
         return view('goods.edit', [
-            'goods' => $goods
+            'goods' => $goods,
         ]);
     }
 
